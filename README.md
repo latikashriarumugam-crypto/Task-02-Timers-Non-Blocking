@@ -12,23 +12,16 @@ Components Used
 - Red LED
 - Green LED
 - 220Ω resistors
-
 Working
-
 - Red LED blinks every 1 second.
 - Green LED blinks every 2 seconds.
 - Both LEDs operate independently.
-
 Concept Used
-
 The "millis()" function is used to track elapsed time without stopping the main loop using "delay()".
-
 Expected Outcome
-
 A non-blocking Arduino program where two LEDs blink at different time intervals.
-
 How to Run
-
 1. Open the project in Wokwi.
 2. Run the simulation.
 3. Observe both LEDs blinking independently.
+   https://wokwi.com/projects/484481125553126401
